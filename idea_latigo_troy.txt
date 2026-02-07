@@ -1,0 +1,1 @@
+As a student, I want AI to summarize my long notes into key points, so that I can review faster before quizzes and exams.
